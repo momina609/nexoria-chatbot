@@ -1,10 +1,14 @@
+# Core
 langchain-ollama
 langchain-core
 python-dotenv
+
+# main.py (terminal chatbot) - install PyAudio separately if running main.py locally
 schedule
 yagmail
 SpeechRecognition
-PyAudio
+
+# app.py (Streamlit dashboard)
 streamlit
 streamlit-mic-recorder
 pypdf

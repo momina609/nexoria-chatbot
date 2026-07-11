@@ -1,0 +1,14 @@
+langchain-ollama
+langchain-core
+python-dotenv
+schedule
+yagmail
+SpeechRecognition
+PyAudio
+streamlit
+streamlit-mic-recorder
+pypdf
+pydub
+reportlab
+numpy
+langchain-groq
